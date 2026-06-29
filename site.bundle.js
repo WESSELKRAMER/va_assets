@@ -26,8 +26,10 @@
     gsap.ticker.lagSmoothing(0);
 
     window.addEventListener('load', () => {
-      ScrollTrigger.refresh();
-      lenis.resize();
+      setTimeout(() => {
+        ScrollTrigger.refresh();
+        lenis.resize();
+      }, 500);
     });
 
     // — Keen Slider —
